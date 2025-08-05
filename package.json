@@ -1,5 +1,5 @@
 {
-  "name": "@openrouter/ai-sdk-provider",
+  "name": "@c0va23/ai-sdk-provider-openrouter",
   "version": "1.0.0-beta.8",
   "license": "Apache-2.0",
   "sideEffects": false,
